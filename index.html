@@ -1,12 +1,13 @@
 <!DOCTYPE html>
+
 <html lang="pl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Best Diesel Tank | Zbiorniki na paliwo, AdBlue i nagrzewnice | Certyfikowany Dealer JFC</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
-    <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Best Diesel Tank | Zbiorniki na paliwo, AdBlue i nagrzewnice | Certyfikowany Dealer JFC</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<style>
         :root {
             --brand-main: #4dbb3c;
             --brand-second: #1e9bff;
@@ -353,94 +354,80 @@
 </style>
 </head>
 <body>
-    <canvas id="bg-canvas"></canvas>
-
-    <nav class="main-nav">
-        <div class="nav-inner site-shell">
-            <div class="nav-links">
-                <a href="index.html" class="active">Paliwo</a>
-                <a href="adblue.html" class="">AdBlue</a>
-                <a href="rsm.html">RSM</a>
-                <a href="nagrzewnice.html" class="heater-nav">Nagrzewnice</a>
-                <a href="o-firmie.html">O firmie</a>
-                <a href="#kontakt">Kontakt</a>
-            </div>
-            <div class="logo-wrapper" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
-                <img src="logo%20BDT.png" alt="Best Diesel Tank" class="logo-bdt">
-                <span class="dealer-tag">Certyfikowany Dealer JFC</span>
-            </div>
-            <div class="expert-box">
-                <strong>Eksperci BDT</strong>
-                <span>Dostępni: Pon - Pt 8:00 - 21:00, Sob 10:00 - 18:00</span>
-            </div>
-        </div>
-        <div class="mobile-nav">
-            <a href="index.html" class="active">Paliwo</a>
-            <a href="adblue.html" class="">AdBlue</a>
-                <a href="rsm.html">RSM</a>
-                <a href="nagrzewnice.html" class="heater-nav">Nagrzewnice</a>
-            <a href="#katalog">Katalog</a>
-            <a href="o-firmie.html">O firmie</a>
-                <a href="#kontakt">Kontakt</a>
-        </div>
-    </nav>
-    <div class="christmas-lights" aria-hidden="true"><i style="--light:#ffd27a"></i><i style="--light:#ec7067"></i><i style="--light:#76c996"></i><i style="--light:#e9efff"></i><i style="--light:#ffd27a"></i><i style="--light:#ec7067"></i><i style="--light:#76c996"></i><i style="--light:#e9efff"></i><i style="--light:#ffd27a"></i><i style="--light:#ec7067"></i><i style="--light:#76c996"></i><i style="--light:#e9efff"></i><i style="--light:#ffd27a"></i><i style="--light:#ec7067"></i><i style="--light:#76c996"></i><i style="--light:#e9efff"></i><i style="--light:#ffd27a"></i><i style="--light:#ec7067"></i><i style="--light:#76c996"></i><i style="--light:#e9efff"></i><i style="--light:#ffd27a"></i><i style="--light:#ec7067"></i><i style="--light:#76c996"></i><i style="--light:#e9efff"></i><i style="--light:#ffd27a"></i><i style="--light:#ec7067"></i><i style="--light:#76c996"></i><i style="--light:#e9efff"></i><i style="--light:#ffd27a"></i><i style="--light:#ec7067"></i><i style="--light:#76c996"></i><i style="--light:#e9efff"></i></div>
-    <div class="christmas-greeting"><svg aria-hidden="true" viewBox="0 0 24 30" fill="none"><path d="M12 0v7" stroke="#d7b674"/><rect x="9" y="6" width="6" height="4" rx="1" fill="#d7b674"/><circle cx="12" cy="19" r="10" fill="#a93d38" stroke="#e6b96e"/><path d="M3 16q9 7 18 0M3 21q9 7 18 0" stroke="#f2d69a" stroke-width="1.3"/></svg><span>Spokojnych Świąt Bożego Narodzenia i pomyślności w Nowym Roku życzy Best Diesel Tank!</span><svg aria-hidden="true" viewBox="0 0 24 30" fill="none"><path d="M12 0v7" stroke="#d7b674"/><rect x="9" y="6" width="6" height="4" rx="1" fill="#d7b674"/><circle cx="12" cy="19" r="10" fill="#a93d38" stroke="#e6b96e"/><path d="M3 16q9 7 18 0M3 21q9 7 18 0" stroke="#f2d69a" stroke-width="1.3"/></svg></div>
-    <canvas id="christmas-snow" aria-hidden="true"></canvas>
-
-
-    <header class="hero">
-        <img src="targiBestDieselTank.webp" alt="Best Diesel Tank - certyfikowany dealer JFC">
-    </header>
-
-    <section class="hero-caption">
-        <div class="hero-content">
-            <span class="eyebrow">Paliwo • JFC Polska • BDT</span>
-            <h1>Zbiorniki <span>na paliwo</span></h1>
-            <p>Stacjonarne i mobilne systemy magazynowania paliwa JFC</p>
-            <div class="hero-actions"><a href="#katalog" class="btn-primary">Zobacz zbiorniki paliwa</a><a href="adblue.html" class="btn-secondary">Przejdź do AdBlue</a><a href="nagrzewnice.html" class="btn-secondary heater-nav">Nagrzewnice VELTRON</a></div>
-        <button id="christmas-toggle" class="christmas-toggle" type="button" aria-pressed="false">Wyłącz padający śnieg</button>
-        </div>
-    </section>
-
-    <section class="heater-promo" aria-labelledby="nowosc"><img src="img/veltron-oferta.webp" alt="Mobilne nagrzewnice olejowe VELTRON" loading="lazy" width="1408" height="1056"><div><span class="eyebrow">Nowość w ofercie</span><h2 id="nowosc">Nagrzewnice olejowe VELTRON</h2><p>Mobilne ogrzewanie warsztatów, magazynów i hal. Poznaj pięć modeli o mocy od 10,4 do 58 kW.</p><a class="btn-primary" href="nagrzewnice.html">Zobacz nagrzewnice</a></div></section>
-    <section class="site-shell" style="padding:24px 18px"><div class="glass-panel" style="padding:26px;border-radius:14px;border-left:4px solid #4dbb3c"><span class="eyebrow">Nowość w ofercie • Rolnictwo</span><h2 style="font-size:clamp(28px,4vw,44px);font-weight:900;color:#4dbb3c">Zbiorniki na RSM</h2><p style="font-size:19px;margin:12px 0 20px">Cztery modele JFC Polska, od 9 000 do 23 000 litrów. Poznaj rozwiązania do magazynowania nawozów płynnych.</p><a class="btn-primary" href="rsm.html">Zobacz zbiorniki RSM</a></div></section>
+<canvas id="bg-canvas"></canvas>
+<nav class="main-nav">
+<div class="nav-inner site-shell">
+<div class="nav-links">
+<a class="active" href="index.html">Paliwo</a>
+<a class="" href="adblue.html">AdBlue</a>
+<a href="rsm.html">RSM</a>
+<a class="heater-nav" href="nagrzewnice.html">Nagrzewnice</a>
+<a href="o-firmie.html">O firmie</a>
+<a href="kontakt.html">Kontakt</a>
+</div>
+<div class="logo-wrapper" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+<img alt="Best Diesel Tank" class="logo-bdt" src="logo%20BDT.png"/>
+<span class="dealer-tag">Certyfikowany Dealer JFC</span>
+</div>
+<div class="expert-box">
+<strong>Eksperci BDT</strong>
+<span>Dostępni: Pon - Pt 8:00 - 21:00, Sob 10:00 - 18:00</span>
+</div>
+</div>
+<div class="mobile-nav">
+<a class="active" href="index.html">Paliwo</a>
+<a class="" href="adblue.html">AdBlue</a>
+<a href="rsm.html">RSM</a>
+<a class="heater-nav" href="nagrzewnice.html">Nagrzewnice</a>
+<a href="#katalog">Katalog</a>
+<a href="o-firmie.html">O firmie</a>
+<a href="kontakt.html">Kontakt</a>
+</div>
+</nav>
+<div aria-hidden="true" class="christmas-lights"><i style="--light:#ffd27a"></i><i style="--light:#ec7067"></i><i style="--light:#76c996"></i><i style="--light:#e9efff"></i><i style="--light:#ffd27a"></i><i style="--light:#ec7067"></i><i style="--light:#76c996"></i><i style="--light:#e9efff"></i><i style="--light:#ffd27a"></i><i style="--light:#ec7067"></i><i style="--light:#76c996"></i><i style="--light:#e9efff"></i><i style="--light:#ffd27a"></i><i style="--light:#ec7067"></i><i style="--light:#76c996"></i><i style="--light:#e9efff"></i><i style="--light:#ffd27a"></i><i style="--light:#ec7067"></i><i style="--light:#76c996"></i><i style="--light:#e9efff"></i><i style="--light:#ffd27a"></i><i style="--light:#ec7067"></i><i style="--light:#76c996"></i><i style="--light:#e9efff"></i><i style="--light:#ffd27a"></i><i style="--light:#ec7067"></i><i style="--light:#76c996"></i><i style="--light:#e9efff"></i><i style="--light:#ffd27a"></i><i style="--light:#ec7067"></i><i style="--light:#76c996"></i><i style="--light:#e9efff"></i></div>
+<div class="christmas-greeting"><svg aria-hidden="true" fill="none" viewbox="0 0 24 30"><path d="M12 0v7" stroke="#d7b674"></path><rect fill="#d7b674" height="4" rx="1" width="6" x="9" y="6"></rect><circle cx="12" cy="19" fill="#a93d38" r="10" stroke="#e6b96e"></circle><path d="M3 16q9 7 18 0M3 21q9 7 18 0" stroke="#f2d69a" stroke-width="1.3"></path></svg><span>Spokojnych Świąt Bożego Narodzenia i pomyślności w Nowym Roku życzy Best Diesel Tank!</span><svg aria-hidden="true" fill="none" viewbox="0 0 24 30"><path d="M12 0v7" stroke="#d7b674"></path><rect fill="#d7b674" height="4" rx="1" width="6" x="9" y="6"></rect><circle cx="12" cy="19" fill="#a93d38" r="10" stroke="#e6b96e"></circle><path d="M3 16q9 7 18 0M3 21q9 7 18 0" stroke="#f2d69a" stroke-width="1.3"></path></svg></div>
+<canvas aria-hidden="true" id="christmas-snow"></canvas>
+<header class="hero">
+<img alt="Best Diesel Tank - certyfikowany dealer JFC" src="targiBestDieselTank.webp"/>
+</header>
+<section class="hero-caption">
+<div class="hero-content">
+<span class="eyebrow">Paliwo • JFC Polska • BDT</span>
+<h1>Zbiorniki <span>na paliwo</span></h1>
+<p>Stacjonarne i mobilne systemy magazynowania paliwa JFC</p>
+<div class="hero-actions"><a class="btn-primary" href="#katalog">Zobacz zbiorniki paliwa</a><a class="btn-secondary" href="adblue.html">Przejdź do AdBlue</a><a class="btn-secondary heater-nav" href="nagrzewnice.html">Nagrzewnice VELTRON</a></div>
+<button aria-pressed="false" class="christmas-toggle" id="christmas-toggle" type="button">Wyłącz padający śnieg</button>
+</div>
+</section>
+<section aria-labelledby="nowosc" class="heater-promo"><img alt="Mobilne nagrzewnice olejowe VELTRON" height="1056" loading="lazy" src="img/veltron-oferta.webp" width="1408"/><div><span class="eyebrow">Nowość w ofercie</span><h2 id="nowosc">Nagrzewnice olejowe VELTRON</h2><p>Mobilne ogrzewanie warsztatów, magazynów i hal. Poznaj pięć modeli o mocy od 10,4 do 58 kW.</p><a class="btn-primary" href="nagrzewnice.html">Zobacz nagrzewnice</a></div></section>
+<section class="site-shell" style="padding:24px 18px"><div class="glass-panel" style="padding:26px;border-radius:14px;border-left:4px solid #4dbb3c"><span class="eyebrow">Nowość w ofercie • Rolnictwo</span><h2 style="font-size:clamp(28px,4vw,44px);font-weight:900;color:#4dbb3c">Zbiorniki na RSM</h2><p style="font-size:19px;margin:12px 0 20px">Cztery modele JFC Polska, od 9 000 do 23 000 litrów. Poznaj rozwiązania do magazynowania nawozów płynnych.</p><a class="btn-primary" href="rsm.html">Zobacz zbiorniki RSM</a></div></section>
 <main id="katalog">
-        <div class="section-heading site-shell">
-            <h2>Katalog zbiorników na paliwo</h2>
-            <p>Wszystkie modele.</p>
-        </div>
-        <div class="category-scroller site-shell">
-            <a class="category-anchor" href="#stationary">Stacjonarne</a>
-            <a class="category-anchor" href="#truck">Truck Tank mobilne</a>
-            <a class="category-anchor" href="#combi">Truck Tank COMBI</a>
-        </div>
-        <div id="product-sections"></div>
-    </main>
-
-    <section id="kontakt" class="contact-section">
-        <div class="glass-panel contact-card">
-            <h2>Kontakt z ekspertem</h2>
-            <p>Masz pytania? Chętnie doradzimy w wyborze zbiornika paliwa lub AdBlue, a także nagrzewnicy olejowej.</p>
-            <div class="contact-actions">
-                <a href="tel:+48509999979" class="phone-link">
-                    <span>Zadzwoń do nas</span>
-                    <strong>+48 509 999 979</strong>
-                </a>
-                <a href="mailto:bestdieseltank@o2.pl" class="mail-link">
-                    <span>Napisz wiadomość</span>
-                    <strong>bestdieseltank@o2.pl</strong>
-                </a>
-            </div>
-            <p style="margin-top:30px;padding-top:22px;border-top:1px solid rgba(255,255,255,.1);font-size:13px;color:#9ca3af;">
-                Krzysztof Darczuk<br><span style="color:var(--brand-main)">Specjalista ds. Systemów Magazynowania Paliw</span>
-            </p>
-        </div>
-    </section>
-
-    <footer>Best Diesel Tank &copy; 2026 | Wszelkie prawa zastrzeżone</footer>
-
-    <script>
+<div class="section-heading site-shell">
+<h2>Katalog zbiorników na paliwo</h2>
+<p>Wszystkie modele.</p>
+</div>
+<div class="category-scroller site-shell">
+<a class="category-anchor" href="#stationary">Stacjonarne</a>
+<a class="category-anchor" href="#truck">Truck Tank mobilne</a>
+<a class="category-anchor" href="#combi">Truck Tank COMBI</a>
+</div>
+<div id="product-sections"></div>
+</main>
+<section class="contact-section" id="kontakt">
+<div class="glass-panel contact-card">
+<h2>Kontakt z ekspertem</h2>
+<p>Masz pytania? Chętnie doradzimy w wyborze zbiornika paliwa lub AdBlue, a także nagrzewnicy olejowej.</p>
+<div class="contact-actions">
+<a class="phone-link" href="kontakt.html">Kontakt telefoniczny</a>
+<a class="mail-link" href="kontakt.html#formularz">Napisz przez formularz</a>
+</div>
+<p style="margin-top:30px;padding-top:22px;border-top:1px solid rgba(255,255,255,.1);font-size:13px;color:#9ca3af;">
+                Krzysztof Darczuk<br/><span style="color:var(--brand-main)">Specjalista ds. Systemów Magazynowania Paliw</span>
+</p>
+</div>
+</section>
+<footer>Best Diesel Tank © 2026 | Wszelkie prawa zastrzeżone</footer>
+<script>
         // --- BAZA DANYCH ---
         const db = [
              {
@@ -603,7 +590,7 @@
                     Zobacz konfiguracje wnętrza
                 </a>` : '';
             const configLink = SHOW_CONFIG_MAIL ? `
-                <a href="#kontakt" onclick="setProductInMessage('${safeText(p.name)}')" class="btn-inside">
+                <a href="kontakt.html?produkt=${encodeURIComponent(p.name)}#formularz" class="btn-inside">
                     Zapytaj o konfigurację
                 </a>` : '';
 
@@ -664,19 +651,9 @@
             }).join('');
         }
 
-        function scrollToContact(productName = '') {
-            if (SHOW_CONFIG_MAIL && productName) setProductInMessage(productName);
-            document.getElementById('kontakt').scrollIntoView({ behavior: 'smooth' });
-        }
-
-        function setProductInMessage(productName) {
-            const subjectPrefix = PRODUCT_BADGE === 'AdBlue' ? 'Zapytanie o zbiornik AdBlue ' : 'Zapytanie o zbiornik paliwa ';
-            const subject = encodeURIComponent(subjectPrefix + productName);
-            const body = encodeURIComponent('Dzień dobry,\n\nProszę o ofertę i potwierdzenie konfiguracji dla modelu: ' + productName + '.\n\nPozdrawiam');
-            document.querySelectorAll('a[href^="mailto:"]').forEach(link => {
-                link.href = 'mailto:bestdieseltank@o2.pl?subject=' + subject + '&body=' + body;
-            });
-        }
+        function scrollToContact(productName = '') { window.location.href = 'kontakt.html?produkt=' + encodeURIComponent(productName) + '#formularz'; }
+        function setProductInMessage(productName) { scrollToContact(productName); }
+        
 
         window.onload = () => {
             renderProducts();
@@ -684,7 +661,6 @@
 
 
     </script>
-
 <script>
 (() => {
   const canvas = document.getElementById('christmas-snow');
@@ -724,6 +700,5 @@
   reduced.addEventListener('change',sync); document.addEventListener('visibilitychange',sync); window.addEventListener('resize',()=>{if(enabled&&!reduced.matches)resize();}); sync();
 })();
 </script>
-
 </body>
 </html>
