@@ -1,0 +1,6 @@
+1. W repozytorium Best-Diesel-Tank, gałąź main, zastąp index.html.
+2. Dodaj nagrzewnice.html i targiBestDieselTank.webp w katalogu głównym.
+3. Wgraj zawartość folderu img z paczki do istniejącego img (nie usuwaj istniejących zdjęć).
+4. Commit changes.
+5. W adblue.html oraz opcjonalnie inside.html dodaj w menu desktopowym i mobilnym: <a href="nagrzewnice.html">Nagrzewnice</a>. Nie dołączono tych plików, więc nie zostały zmienione.
+Nowy adres: https://bestdieseltank.pl/nagrzewnice.html

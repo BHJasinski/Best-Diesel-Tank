@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Best Diesel Tank | Zbiorniki na paliwo i AdBlue | Certyfikowany Dealer JFC</title>
+    <title>Best Diesel Tank | Zbiorniki na paliwo, AdBlue i nagrzewnice | Certyfikowany Dealer JFC</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
     <style>
@@ -162,9 +162,9 @@
             text-transform: uppercase;
             margin-bottom: 18px;
         }
-        .hero h1 { font-size: clamp(38px, 7vw, 92px); font-weight: 900; text-transform: uppercase; font-style: italic; letter-spacing: -.04em; line-height: .9; }
-        .hero h1 span { color: var(--brand-main); }
-        .hero p { margin: 18px auto 0; color: #e5e7eb; text-transform: uppercase; letter-spacing: .22em; font-weight: 800; font-size: clamp(12px, 2vw, 18px); background: rgba(0,0,0,.24); display: inline-block; padding: 8px 14px; }
+        .hero-content h1 { font-size: clamp(38px, 7vw, 92px); font-weight: 900; text-transform: uppercase; font-style: italic; letter-spacing: -.04em; line-height: .9; }
+        .hero-content h1 span { color: var(--brand-main); }
+        .hero-content p { margin: 18px auto 0; color: #e5e7eb; text-transform: uppercase; letter-spacing: .22em; font-weight: 800; font-size: clamp(12px, 2vw, 18px); background: rgba(0,0,0,.24); display: inline-block; padding: 8px 14px; }
         .hero-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
         .btn-primary, .btn-secondary, .btn-inside, .btn-ask, .category-anchor {
             clip-path: polygon(7% 0, 100% 0, 93% 100%, 0% 100%);
@@ -312,8 +312,8 @@
             .hero { padding: 10px 0 4px; }
             .hero img { width: 100%; max-height: none; border-radius: 0; }
             .hero-content { padding: 22px 14px 20px; }
-            .hero h1 { font-size: clamp(34px, 12vw, 52px); }
-            .hero p { letter-spacing: .12em; }
+            .hero-content h1 { font-size: clamp(34px, 12vw, 52px); }
+            .hero-content p { letter-spacing: .12em; }
             .hero-actions { flex-direction: column; align-items: stretch; }
             /* Powiększenie produktu na telefonie */
             .product-card:hover .image-box img,
@@ -330,7 +330,12 @@
             .contact-card { padding: 24px 18px; }
             footer { letter-spacing: .18em; line-height: 1.8; }
         }
-    </style>
+    
+.heater-nav {color:#ffd08a !important;} .heater-nav:hover {color:#fff !important;}
+.heater-promo {display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:28px;padding:24px;margin:24px auto;border:1px solid #49433a;background:#202124;border-radius:14px;max-width:1180px;}
+.heater-promo img {width:100%;height:auto;border-radius:8px;display:block;} .heater-promo h2 {font-size:clamp(28px,4vw,48px);font-weight:900;line-height:1.05;color:#ffd08a;} .heater-promo p {font-size:18px;margin:12px 0 20px;} .heater-promo .btn-primary {background:#ffb64f;}
+@media(max-width:700px){.heater-promo{grid-template-columns:1fr;margin:18px 12px;padding:16px;gap:16px;}.mobile-nav{flex-wrap:wrap;justify-content:center;}.hero-actions a{width:100%;}.nav-inner{gap:4px;}html{scroll-padding-top:210px;}}
+</style>
 </head>
 <body>
     <canvas id="bg-canvas"></canvas>
@@ -340,6 +345,7 @@
             <div class="nav-links">
                 <a href="index.html" class="active">Paliwo</a>
                 <a href="adblue.html" class="">AdBlue</a>
+                <a href="nagrzewnice.html" class="heater-nav">Nagrzewnice</a>
                 <a href="#kontakt">Kontakt</a>
             </div>
             <div class="logo-wrapper" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
@@ -354,13 +360,14 @@
         <div class="mobile-nav">
             <a href="index.html" class="active">Paliwo</a>
             <a href="adblue.html" class="">AdBlue</a>
+                <a href="nagrzewnice.html" class="heater-nav">Nagrzewnice</a>
             <a href="#katalog">Katalog</a>
             <a href="#kontakt">Kontakt</a>
         </div>
     </nav>
 
     <header class="hero">
-        <img src="img/targiBestDieselTank.jpeg" alt="Best Diesel Tank - certyfikowany dealer JFC">
+        <img src="targiBestDieselTank.webp" alt="Best Diesel Tank - certyfikowany dealer JFC">
     </header>
 
     <section class="hero-caption">
@@ -368,10 +375,11 @@
             <span class="eyebrow">Paliwo • JFC Polska • BDT</span>
             <h1>Zbiorniki <span>na paliwo</span></h1>
             <p>Stacjonarne i mobilne systemy magazynowania paliwa JFC</p>
-            <div class="hero-actions"><a href="#katalog" class="btn-primary">Zobacz zbiorniki paliwa</a><a href="adblue.html" class="btn-secondary">Przejdź do AdBlue</a></div>
+            <div class="hero-actions"><a href="#katalog" class="btn-primary">Zobacz zbiorniki paliwa</a><a href="adblue.html" class="btn-secondary">Przejdź do AdBlue</a><a href="nagrzewnice.html" class="btn-secondary heater-nav">Nagrzewnice VELTRON</a></div>
         </div>
     </section>
 
+    <section class="heater-promo" aria-labelledby="nowosc"><img src="img/veltron-oferta.webp" alt="Mobilne nagrzewnice olejowe VELTRON" loading="lazy" width="1408" height="1056"><div><span class="eyebrow">Nowość w ofercie</span><h2 id="nowosc">Nagrzewnice olejowe VELTRON</h2><p>Mobilne ogrzewanie warsztatów, magazynów i hal. Poznaj pięć modeli o mocy od 10,4 do 58 kW.</p><a class="btn-primary" href="nagrzewnice.html">Zobacz nagrzewnice</a></div></section>
     <main id="katalog">
         <div class="section-heading site-shell">
             <h2>Katalog zbiorników na paliwo</h2>
@@ -388,7 +396,7 @@
     <section id="kontakt" class="contact-section">
         <div class="glass-panel contact-card">
             <h2>Kontakt z ekspertem</h2>
-            <p>Masz pytania? Chętnie doradzimy w wyborze zbiornika paliwa albo właściwego działu AdBlue.</p>
+            <p>Masz pytania? Chętnie doradzimy w wyborze zbiornika paliwa lub AdBlue, a także nagrzewnicy olejowej.</p>
             <div class="contact-actions">
                 <a href="tel:+48509999979" class="phone-link">
                     <span>Zadzwoń do nas</span>

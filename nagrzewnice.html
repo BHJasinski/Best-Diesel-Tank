@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nagrzewnice olejowe VELTRON | Best Diesel Tank</title>
+<meta name="description" content="Mobilne nagrzewnice olejowe VELTRON od 10,4 do 58 kW. Porównaj modele i zapytaj o ofertę Best Diesel Tank.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --brand-main: #c2d442;
+            --brand-second: #1e9bff;
+            --brand-orange: #ff8c00;
+            --brand-dark: #0f1113;
+            --brand-panel: rgba(25, 28, 32, 0.78);
+        }
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; scroll-padding-top: 92px; }
+        body {
+            font-family: 'Rajdhani', sans-serif;
+            background: var(--brand-dark);
+            color: #fff;
+            margin: 0;
+            overflow-x: hidden;
+        }
+        #bg-canvas {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            pointer-events: none;
+        }
+        .site-shell { max-width: 1280px; margin: 0 auto; }
+        .glass-panel {
+            background: var(--brand-panel);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255,255,255,.08);
+            box-shadow: 0 15px 35px rgba(0,0,0,.5);
+        }
+        .main-nav {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background: rgba(15,17,19,.94);
+            border-bottom: 2px solid var(--brand-main);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+        }
+        .nav-inner {
+            min-height: 78px;
+            display: grid;
+            grid-template-columns: 1fr auto 1fr;
+            align-items: center;
+            gap: 20px;
+            padding: 10px 18px;
+        }
+        .nav-links { display: flex; align-items: center; gap: 18px; }
+        .nav-links a, .mobile-nav a, .category-anchor {
+            text-transform: uppercase;
+            font-weight: 900;
+            letter-spacing: .08em;
+            text-decoration: none;
+            transition: .2s ease;
+        }
+        .nav-links a { color: #e8edf2; font-size: 14px; }
+        .nav-links a:hover { color: var(--brand-main); }
+        .logo-wrapper {
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            line-height: 1;
+        }
+        .logo-bdt {
+            height: 78px;
+            width: auto;
+            object-fit: contain;
+            filter: drop-shadow(0 0 15px color-mix(in srgb, var(--brand-main) 45%, transparent));
+        }
+        .dealer-tag {
+            color: var(--brand-main);
+            font-size: 10px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-style: italic;
+            margin-top: 4px;
+            white-space: nowrap;
+        }
+        .expert-box { text-align: right; text-transform: uppercase; color: #cbd5e1; font-weight: 700; }
+        .expert-box strong { color: var(--brand-orange); display: block; font-size: 16px; font-weight: 900; }
+        .expert-box span { font-size: 11px; letter-spacing: -.02em; }
+        .mobile-nav {
+            display: none;
+            gap: 10px;
+            overflow-x: auto;
+            padding: 0 14px 12px;
+            scrollbar-width: none;
+        }
+        .mobile-nav::-webkit-scrollbar, .category-scroller::-webkit-scrollbar { display: none; }
+        .mobile-nav a {
+            flex: 0 0 auto;
+            color: #fff;
+            background: rgba(255,255,255,.06);
+            border: 1px solid rgba(255,255,255,.12);
+            border-radius: 999px;
+            padding: 10px 14px;
+            font-size: 12px;
+        }
+        .mobile-nav a.active, .nav-links a.active { color: var(--brand-main); }
+        .hero {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: visible;
+            background: linear-gradient(180deg, #090b0e 0%, #10151a 100%);
+            padding: 18px 14px 10px;
+        }
+        .hero img {
+            display: block;
+            width: min(1180px, 100%);
+            height: auto;
+            max-height: 72vh;
+            object-fit: contain;
+            object-position: center center;
+            opacity: 1;
+            filter: none;
+            border-radius: 2px;
+        }
+        .hero:after {
+            display: none;
+        }
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            padding: 28px 18px 22px;
+            max-width: 980px;
+            margin: 0 auto;
+            text-shadow: none;
+        }
+        .hero-caption {
+            background: linear-gradient(180deg, #10151a 0%, var(--brand-dark) 100%);
+            border-bottom: 1px solid rgba(255,255,255,.06);
+        }
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            border: 1px solid color-mix(in srgb, var(--brand-main) 50%, transparent);
+            background: color-mix(in srgb, var(--brand-main) 12%, transparent);
+            color: #dcefff;
+            border-radius: 999px;
+            padding: 6px 12px;
+            font-size: 12px;
+            font-weight: 900;
+            letter-spacing: .12em;
+            text-transform: uppercase;
+            margin-bottom: 18px;
+        }
+        .hero-content h1 { font-size: clamp(38px, 7vw, 92px); font-weight: 900; text-transform: uppercase; font-style: italic; letter-spacing: -.04em; line-height: .9; }
+        .hero-content h1 span { color: var(--brand-main); }
+        .hero-content p { margin: 18px auto 0; color: #e5e7eb; text-transform: uppercase; letter-spacing: .22em; font-weight: 800; font-size: clamp(12px, 2vw, 18px); background: rgba(0,0,0,.24); display: inline-block; padding: 8px 14px; }
+        .hero-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
+        .btn-primary, .btn-secondary, .btn-inside, .btn-ask, .category-anchor {
+            clip-path: polygon(7% 0, 100% 0, 93% 100%, 0% 100%);
+        }
+        .btn-primary, .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 50px;
+            padding: 0 24px;
+            text-transform: uppercase;
+            font-weight: 900;
+            letter-spacing: .09em;
+            text-decoration: none;
+            transition: .2s ease;
+        }
+        .btn-primary { color: #050505; background: var(--brand-main); box-shadow: 0 0 24px color-mix(in srgb, var(--brand-main) 35%, transparent); }
+        .btn-secondary { color: #fff; background: #2f343a; border: 1px solid rgba(255,255,255,.13); }
+        .btn-primary:hover, .btn-secondary:hover { transform: translateY(-2px); filter: brightness(1.12); }
+        .section-heading { text-align: center; padding: 64px 18px 26px; }
+        .section-heading h2 { font-size: clamp(32px, 5vw, 56px); font-weight: 900; text-transform: uppercase; font-style: italic; letter-spacing: -.03em; }
+        .section-heading p { max-width: 780px; margin: 14px auto 0; color: #aeb8c5; text-transform: uppercase; letter-spacing: .12em; font-weight: 800; font-size: 13px; }
+        .category-scroller {
+            display: flex;
+            gap: 12px;
+            overflow-x: auto;
+            padding: 0 18px 22px;
+            justify-content: center;
+            scrollbar-width: none;
+        }
+        .category-anchor {
+            flex: 0 0 auto;
+            border: 1px solid var(--brand-main);
+            color: #fff;
+            background: #2a2d31;
+            padding: 13px 20px;
+            font-size: 13px;
+            white-space: nowrap;
+        }
+        .category-anchor:hover { color: #050505; background: var(--brand-main); box-shadow: 0 0 18px color-mix(in srgb, var(--brand-main) 40%, transparent); }
+        .product-section { padding: 26px 18px 54px; border-top: 1px solid rgba(255,255,255,.06); }
+        .group-title { display: flex; align-items: end; justify-content: space-between; gap: 14px; margin-bottom: 20px; }
+        .group-title h3 { color: var(--brand-main); font-size: clamp(26px, 4vw, 40px); font-weight: 900; text-transform: uppercase; font-style: italic; letter-spacing: -.02em; }
+        .group-title span { color: #9ca3af; font-weight: 900; text-transform: uppercase; letter-spacing: .12em; font-size: 12px; }
+        .product-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; align-items: stretch; }
+        .product-card {
+            display: flex;
+            flex-direction: column;
+            min-height: 100%;
+            border-radius: 18px;
+            padding: 24px;
+            position: relative;
+            overflow: visible;
+            border: 2px solid #3d4147;
+            transition: .25s ease;
+        }
+        .product-card:hover {
+            z-index: 30;
+            border-color: var(--brand-main);
+            box-shadow: 0 0 30px color-mix(in srgb, var(--brand-main) 20%, transparent);
+        }
+        .product-badge { position: absolute; top: 14px; right: 14px; border: 1px solid color-mix(in srgb, var(--brand-main) 50%, transparent); color: #dcefff; background: color-mix(in srgb, var(--brand-main) 9%, transparent); padding: 4px 10px; border-radius: 999px; font-weight: 900; font-size: 10px; text-transform: uppercase; letter-spacing: .12em; }
+        .image-box {
+            height: 210px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 24px;
+            background: rgba(255,255,255,.05);
+            border-radius: 14px;
+            padding: 14px;
+            overflow: visible;
+            position: relative;
+            z-index: 2;
+        }
+        .image-box img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+            transition: transform .28s ease, filter .28s ease;
+            transform-origin: center center;
+            will-change: transform;
+            position: relative;
+            z-index: 3;
+        }
+        /* Powiększenie produktu na komputerze */
+        .product-card:hover .image-box img,
+        .product-card:focus-within .image-box img,
+        .product-card:active .image-box img {
+            transform: scale(1.55);
+            filter: drop-shadow(0 18px 32px rgba(0,0,0,.58));
+        }
+        .product-card h4 { font-size: 24px; line-height: 1.05; font-weight: 900; text-transform: uppercase; font-style: italic; color: var(--brand-main); border-left: 4px solid var(--brand-main); padding-left: 12px; margin-bottom: 16px; }
+        .facts { background: rgba(0,0,0,.38); border-radius: 10px; padding: 12px; margin-bottom: 18px; font-size: 13px; font-weight: 800; text-transform: uppercase; color: #cbd5e1; }
+        .facts span { display: flex; justify-content: space-between; gap: 10px; }
+        .facts strong { color: #fff; text-align: right; }
+        .facts span + span { margin-top: 6px; }
+        .facts .capacity { color: var(--brand-main); }
+        .advantages-title { color: var(--brand-main); font-size: 12px; font-weight: 900; text-transform: uppercase; letter-spacing: .08em; margin-bottom: 10px; }
+        .advantages { color: #e5e7eb; font-size: 14px; font-style: italic; line-height: 1.35; margin-bottom: 18px; }
+        .advantages li { display: flex; gap: 8px; align-items: flex-start; margin-bottom: 5px; }
+        .advantages li:before { content: ''; width: 7px; height: 7px; margin-top: 6px; border-radius: 50%; background: var(--brand-main); flex: 0 0 auto; }
+        .toggle-details-btn { width: 100%; display: flex; align-items: center; justify-content: space-between; background: transparent; border: 0; border-bottom: 1px solid rgba(255,255,255,.12); color: #fff; padding: 10px 0; font-size: 12px; font-weight: 900; text-transform: uppercase; cursor: pointer; }
+        .toggle-details-btn:hover { color: var(--brand-main); }
+        .toggle-details-btn svg { width: 16px; transition: .25s ease; }
+        .toggle-details-btn.active svg { transform: rotate(180deg); }
+        .details-content { max-height: 0; overflow: hidden; opacity: 0; transition: max-height .45s ease, opacity .25s ease; }
+        .details-content.open { max-height: 1500px; opacity: 1; }
+        .details-grid { display: grid; gap: 16px; padding: 18px 0; }
+        .details-grid b { display: block; color: var(--brand-orange); border-bottom: 1px solid rgba(255,255,255,.12); padding-bottom: 6px; margin-bottom: 8px; font-size: 12px; text-transform: uppercase; letter-spacing: .12em; }
+        .details-grid ul { color: #aab4c0; font-size: 12px; font-weight: 700; line-height: 1.3; }
+        .details-grid li { margin-bottom: 5px; }
+        .card-actions { display: flex; flex-direction: column; gap: 10px; margin-top: auto; padding-top: 8px; }
+        .btn-inside, .btn-ask { width: 100%; min-height: 44px; display: flex; align-items: center; justify-content: center; text-align: center; gap: 8px; text-decoration: none; text-transform: uppercase; font-size: 12px; font-weight: 900; letter-spacing: .08em; border: 0; cursor: pointer; transition: .2s ease; }
+        .btn-inside { background: transparent; border: 1px solid var(--brand-main); color: var(--brand-main); }
+        .btn-inside:hover { background: color-mix(in srgb, var(--brand-main) 13%, transparent); color: #fff; }
+        .btn-ask { background: #3d4147; color: #fff; border-radius: 9px; clip-path: none; }
+        .btn-ask:hover { background: var(--brand-orange); color: #050505; }
+        .contact-section { padding: 70px 18px; border-top: 1px solid rgba(255,255,255,.08); border-bottom: 1px solid rgba(255,255,255,.08); }
+        .contact-card { max-width: 820px; margin: 0 auto; text-align: center; border-radius: 18px; padding: 36px; border: 2px solid #3d4147; }
+        .contact-card h2 { color: var(--brand-orange); font-size: clamp(30px, 4vw, 42px); font-weight: 900; text-transform: uppercase; font-style: italic; }
+        .contact-card p { color: #cbd5e1; text-transform: uppercase; font-weight: 800; letter-spacing: .12em; margin-top: 8px; }
+        .contact-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 30px; }
+        .contact-actions a { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 96px; text-decoration: none; border-radius: 12px; font-weight: 900; transition: .2s ease; }
+        .phone-link { background: var(--brand-orange); color: #050505; clip-path: polygon(7% 0, 100% 0, 93% 100%, 0% 100%); }
+        .mail-link { background: #3d4147; color: #fff; }
+        .mail-link:hover { background: var(--brand-main); color: #050505; }
+        footer { padding: 44px 18px; text-align: center; color: #6b7280; font-size: 11px; text-transform: uppercase; letter-spacing: .35em; font-weight: 900; }
+        @media (max-width: 1024px) {
+            .nav-inner { grid-template-columns: 1fr auto; }
+            .nav-links { display: none; }
+            .mobile-nav { display: flex; }
+            .expert-box { text-align: right; }
+            .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .category-scroller { justify-content: flex-start; }
+        }
+        @media (max-width: 700px) {
+            html { scroll-padding-top: 128px; }
+            .nav-inner { grid-template-columns: 1fr; min-height: auto; gap: 8px; padding: 8px 12px 6px; }
+            .logo-bdt { height: 62px; }
+            .dealer-tag { font-size: 9px; letter-spacing: 2px; }
+            .expert-box { text-align: center; }
+            .expert-box strong { font-size: 13px; }
+            .expert-box span { font-size: 10px; }
+            .hero { padding: 10px 0 4px; }
+            .hero img { width: 100%; max-height: none; border-radius: 0; }
+            .hero-content { padding: 22px 14px 20px; }
+            .hero-content h1 { font-size: clamp(34px, 12vw, 52px); }
+            .hero-content p { letter-spacing: .12em; }
+            .hero-actions { flex-direction: column; align-items: stretch; }
+            /* Powiększenie produktu na telefonie */
+            .product-card:hover .image-box img,
+            .product-card:focus-within .image-box img,
+            .product-card:active .image-box img {
+                transform: scale(1.35);
+            }
+            .product-grid, .contact-actions { grid-template-columns: 1fr; }
+            .section-heading { padding-top: 38px; }
+            .product-section { padding-left: 12px; padding-right: 12px; }
+            .product-card { padding: 18px; }
+            .image-box { height: 180px; }
+            .group-title { align-items: flex-start; flex-direction: column; }
+            .contact-card { padding: 24px 18px; }
+            footer { letter-spacing: .18em; line-height: 1.8; }
+        }
+    
+.heater-nav {color:#ffd08a !important;} .heater-nav:hover {color:#fff !important;}
+.heater-promo {display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:28px;padding:24px;margin:24px auto;border:1px solid #49433a;background:#202124;border-radius:14px;max-width:1180px;}
+.heater-promo img {width:100%;height:auto;border-radius:8px;display:block;} .heater-promo h2 {font-size:clamp(28px,4vw,48px);font-weight:900;line-height:1.05;color:#ffd08a;} .heater-promo p {font-size:18px;margin:12px 0 20px;} .heater-promo .btn-primary {background:#ffb64f;}
+@media(max-width:700px){.heater-promo{grid-template-columns:1fr;margin:18px 12px;padding:16px;gap:16px;}.mobile-nav{flex-wrap:wrap;justify-content:center;}.hero-actions a{width:100%;}.nav-inner{gap:4px;}html{scroll-padding-top:210px;}}
+ .heater-card .image-box{background:#fff;overflow:hidden;height:260px;} .heater-card:hover .image-box img,.heater-card:focus-within .image-box img,.heater-card:active .image-box img{transform:none;filter:none;} .heater-card details{margin-bottom:20px;} .heater-card summary{cursor:pointer;padding:12px 0;border-bottom:1px solid #666;font-weight:700;} .heater-card dl div{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid #444;} .heater-card dd{text-align:right;margin:0;} .notice{max-width:1180px;margin:0 auto;padding:18px;color:#cbd5e1;font-size:16px;} </style>
+</head>
+<body><nav class="main-nav">
+        <div class="nav-inner site-shell">
+            <div class="nav-links">
+                <a href="index.html" class="">Paliwo</a>
+                <a href="adblue.html" class="">AdBlue</a>
+                <a href="nagrzewnice.html" class="heater-nav active" aria-current="page">Nagrzewnice</a>
+                <a href="#kontakt">Kontakt</a>
+            </div>
+            <div class="logo-wrapper" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+                <img src="logo%20BDT.png" alt="Best Diesel Tank" class="logo-bdt">
+                <span class="dealer-tag">Certyfikowany Dealer JFC</span>
+            </div>
+            <div class="expert-box">
+                <strong>Eksperci BDT</strong>
+                <span>Dostępni: Pon - Pt 8:00 - 21:00, Sob 10:00 - 18:00</span>
+            </div>
+        </div>
+        <div class="mobile-nav">
+            <a href="index.html" class="">Paliwo</a>
+            <a href="adblue.html" class="">AdBlue</a>
+                <a href="nagrzewnice.html" class="heater-nav active" aria-current="page">Nagrzewnice</a>
+            <a href="#katalog">Katalog</a>
+            <a href="#kontakt">Kontakt</a>
+        </div>
+    </nav><header class="hero"><img src="img/veltron-oferta.webp" alt="Oferta mobilnych nagrzewnic olejowych VELTRON" width="1408" height="1056"></header><section class="hero-caption"><div class="hero-content"><span class="eyebrow">VELTRON • Nowość w ofercie BDT</span><h1>Mobilne <span>nagrzewnice olejowe</span></h1><p>Rozwiązania grzewcze dla warsztatów, magazynów i przemysłu</p><div class="hero-actions"><a class="btn-primary" href="#katalog">Porównaj modele</a><a class="btn-secondary" href="#kontakt">Skontaktuj się z nami</a></div></div></section><main id="katalog" class="site-shell"><div class="section-heading"><h2>Wybierz model VELTRON</h2><p>5 modeli • 10,4–58 kW</p></div><div class="product-section"><div class="product-grid"><article class="glass-panel product-card heater-card"><div class="image-box"><img src="img/produkt-veltron-dhoe-90.webp" alt="Nagrzewnica VELTRON DHOE-90" loading="lazy"></div><h4>DHOE-90</h4><div class="facts"><span>Moc<strong class="capacity">10,4 kW</strong></span><span>Powierzchnia wg katalogu<strong>36–53 m²</strong></span><span>Zużycie przy pracy ciągłej<strong>0,8–1 l/h</strong></span></div><details><summary>Parametry techniczne</summary><dl><div><dt>Moc grzewcza</dt><dd>9000 kcal/h</dd></div><div><dt>Kubatura wg katalogu</dt><dd>200–385 m³</dd></div><div><dt>Zbiornik</dt><dd>25 l</dd></div><div><dt>Masa</dt><dd>42 kg</dd></div><div><dt>Pobór energii</dt><dd>50 W</dd></div><div><dt>Zasilanie</dt><dd>230 V / 50 Hz</dd></div><div><dt>Regulacja</dt><dd>0–40 °C</dd></div><div><dt>Pilot</dt><dd>Tak</dd></div><div><dt>Wymiary</dt><dd>800 × 280 × 970 mm (wg rysunku; do potwierdzenia)</dd></div></dl></details><div class="card-actions"><a class="btn-inside" href="img/veltron-dhoe-90.webp" target="_blank" rel="noopener">Karta katalogowa</a><a class="btn-ask" href="mailto:bestdieseltank@o2.pl?subject=Zapytanie%20o%20VELTRON%20DHOE-90">Zapytaj o cenę i dostępność</a></div></article><article class="glass-panel product-card heater-card"><div class="image-box"><img src="img/produkt-veltron-dhoe-210.webp" alt="Nagrzewnica VELTRON DHOE-210" loading="lazy"></div><h4>DHOE-210</h4><div class="facts"><span>Moc<strong class="capacity">24,4 kW</strong></span><span>Powierzchnia wg katalogu<strong>135–237 m²</strong></span><span>Zużycie przy pracy ciągłej<strong>1,8–2,1 l/h</strong></span></div><details><summary>Parametry techniczne</summary><dl><div><dt>Moc grzewcza</dt><dd>21000 kcal/h</dd></div><div><dt>Kubatura wg katalogu</dt><dd>1600–3660 m³</dd></div><div><dt>Zbiornik</dt><dd>45 l</dd></div><div><dt>Masa</dt><dd>63 kg</dd></div><div><dt>Pobór energii</dt><dd>65 W</dd></div><div><dt>Zasilanie</dt><dd>230 V / 50 Hz</dd></div><div><dt>Regulacja</dt><dd>0–40 °C</dd></div><div><dt>Pilot</dt><dd>Tak</dd></div><div><dt>Wymiary (szer. × gł. × wys.)</dt><dd>1300 × 320 × 1300 mm</dd></div></dl></details><div class="card-actions"><a class="btn-inside" href="img/veltron-dhoe-210.webp" target="_blank" rel="noopener">Karta katalogowa</a><a class="btn-ask" href="mailto:bestdieseltank@o2.pl?subject=Zapytanie%20o%20VELTRON%20DHOE-210">Zapytaj o cenę i dostępność</a></div></article><article class="glass-panel product-card heater-card"><div class="image-box"><img src="img/produkt-veltron-dhoe-250f.webp" alt="Nagrzewnica VELTRON DHOE-250F" loading="lazy"></div><h4>DHOE-250F</h4><div class="facts"><span>Moc<strong class="capacity">29 kW</strong></span><span>Powierzchnia wg katalogu<strong>166–280 m²</strong></span><span>Zużycie przy pracy ciągłej<strong>2–2,3 l/h</strong></span></div><details><summary>Parametry techniczne</summary><dl><div><dt>Moc grzewcza</dt><dd>25000 kcal/h</dd></div><div><dt>Kubatura wg katalogu</dt><dd>2100–4680 m³</dd></div><div><dt>Zbiornik</dt><dd>80 l</dd></div><div><dt>Masa</dt><dd>105 kg</dd></div><div><dt>Pobór energii</dt><dd>110 W</dd></div><div><dt>Zasilanie</dt><dd>230 V / 50 Hz</dd></div><div><dt>Regulacja</dt><dd>0–40 °C</dd></div><div><dt>Pilot</dt><dd>Tak</dd></div><div><dt>Wymiary (szer. × gł. × wys.)</dt><dd>1350 × 350 × 1600 mm</dd></div></dl></details><div class="card-actions"><a class="btn-inside" href="img/veltron-dhoe-250f.webp" target="_blank" rel="noopener">Karta katalogowa</a><a class="btn-ask" href="mailto:bestdieseltank@o2.pl?subject=Zapytanie%20o%20VELTRON%20DHOE-250F">Zapytaj o cenę i dostępność</a></div></article><article class="glass-panel product-card heater-card"><div class="image-box"><img src="img/produkt-veltron-dhoe-350f.webp" alt="Nagrzewnica VELTRON DHOE-350F" loading="lazy"></div><h4>DHOE-350F</h4><div class="facts"><span>Moc<strong class="capacity">40,7 kW</strong></span><span>Powierzchnia wg katalogu<strong>231–330 m²</strong></span><span>Zużycie przy pracy ciągłej<strong>3,4–3,8 l/h</strong></span></div><details><summary>Parametry techniczne</summary><dl><div><dt>Moc grzewcza</dt><dd>35000 kcal/h</dd></div><div><dt>Kubatura wg katalogu</dt><dd>3510–5990 m³</dd></div><div><dt>Zbiornik</dt><dd>90 l</dd></div><div><dt>Masa</dt><dd>123 kg</dd></div><div><dt>Pobór energii</dt><dd>115 W</dd></div><div><dt>Zasilanie</dt><dd>230 V / 50 Hz</dd></div><div><dt>Regulacja</dt><dd>0–40 °C</dd></div><div><dt>Pilot</dt><dd>Tak</dd></div><div><dt>Wymiary (szer. × gł. × wys.)</dt><dd>1380 × 400 × 1830 mm</dd></div></dl></details><div class="card-actions"><a class="btn-inside" href="img/veltron-dhoe-350f.webp" target="_blank" rel="noopener">Karta katalogowa</a><a class="btn-ask" href="mailto:bestdieseltank@o2.pl?subject=Zapytanie%20o%20VELTRON%20DHOE-350F">Zapytaj o cenę i dostępność</a></div></article><article class="glass-panel product-card heater-card"><div class="image-box"><img src="img/produkt-veltron-dhoe-500f.webp" alt="Nagrzewnica VELTRON DHOE-500F" loading="lazy"></div><h4>DHOE-500F</h4><div class="facts"><span>Moc<strong class="capacity">58 kW</strong></span><span>Powierzchnia wg katalogu<strong>330–500 m²</strong></span><span>Zużycie przy pracy ciągłej<strong>4–4,4 l/h</strong></span></div><details><summary>Parametry techniczne</summary><dl><div><dt>Moc grzewcza</dt><dd>49800 kcal/h</dd></div><div><dt>Kubatura wg katalogu</dt><dd>5008–9090 m³</dd></div><div><dt>Zbiornik</dt><dd>90 l</dd></div><div><dt>Masa</dt><dd>130 kg</dd></div><div><dt>Pobór energii</dt><dd>115 W</dd></div><div><dt>Zasilanie</dt><dd>230 V / 50 Hz</dd></div><div><dt>Regulacja</dt><dd>0–40 °C</dd></div><div><dt>Pilot</dt><dd>Tak</dd></div><div><dt>Wymiary (szer. × gł. × wys.)</dt><dd>1530 × 450 × 1920 mm</dd></div></dl></details><div class="card-actions"><a class="btn-inside" href="img/veltron-dhoe-500f.webp" target="_blank" rel="noopener">Karta katalogowa</a><a class="btn-ask" href="mailto:bestdieseltank@o2.pl?subject=Zapytanie%20o%20VELTRON%20DHOE-500F">Zapytaj o cenę i dostępność</a></div></article></div></div><p class="notice">Parametry pochodzą z przekazanych kart katalogowych. Dobór mocy zależy od izolacji, wentylacji i warunków pracy. Urządzenia należy stosować zgodnie z instrukcją producenta, z zapewnieniem wymaganej wentylacji i zasad bezpieczeństwa.</p></main><section id="kontakt" class="contact-section">
+        <div class="glass-panel contact-card">
+            <h2>Kontakt z ekspertem</h2>
+            <p>Masz pytania? Chętnie doradzimy w wyborze zbiornika paliwa lub AdBlue, a także nagrzewnicy olejowej.</p>
+            <div class="contact-actions">
+                <a href="tel:+48509999979" class="phone-link">
+                    <span>Zadzwoń do nas</span>
+                    <strong>+48 509 999 979</strong>
+                </a>
+                <a href="mailto:bestdieseltank@o2.pl" class="mail-link">
+                    <span>Napisz wiadomość</span>
+                    <strong>bestdieseltank@o2.pl</strong>
+                </a>
+            </div>
+            <p style="margin-top:30px;padding-top:22px;border-top:1px solid rgba(255,255,255,.1);font-size:13px;color:#9ca3af;">
+                Krzysztof Darczuk<br><span style="color:var(--brand-main)">Specjalista ds. Systemów Magazynowania Paliw</span>
+            </p>
+        </div>
+    </section>
+
+    <footer>Best Diesel Tank &copy; 2026 | Wszelkie prawa zastrzeżone</footer></body></html>
