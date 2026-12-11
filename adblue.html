@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Zbiorniki AdBlue JFC: stacjonarne, mobilne i podziemne. Dobór wyposażenia i indywidualna oferta Best Diesel Tank.">
+    <link rel="canonical" href="https://bestdieseltank.pl/adblue.html">
     <title>Zbiorniki AdBlue | Best Diesel Tank | Certyfikowany Dealer JFC</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
@@ -328,37 +330,57 @@
             .contact-card { padding: 24px 18px; }
             footer { letter-spacing: .18em; line-height: 1.8; }
         }
-    </style>
+    
+.main-nav .nav-inner {grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:18px;padding:8px 18px;}
+.main-nav .logo-wrapper {display:flex;flex-direction:row;align-items:center;justify-content:center;gap:14px;cursor:default;}
+.bdt-home {display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.bdt-home:focus-visible {outline:2px solid #ffd08a;outline-offset:3px;}
+.main-nav .logo-bdt {height:132px;width:auto;max-width:180px;object-fit:contain;}
+.jfc-partner {display:flex;flex-direction:column;align-items:center;justify-content:center;border-left:1px solid #49534d;padding-left:14px;gap:5px;}
+.main-nav .dealer-tag {font-size:10px;letter-spacing:1px;line-height:1.2;margin:0;color:var(--brand-main);}
+.jfc-logo {display:block;width:145px;height:auto;mix-blend-mode:screen;}
+html {scroll-padding-top:165px;}
+@media(max-width:1100px){.main-nav .nav-inner{grid-template-columns:1fr auto;}.main-nav .nav-links{display:none;}.main-nav .mobile-nav{display:flex;}.main-nav .logo-wrapper{justify-self:start;}html{scroll-padding-top:205px;}}
+@media(max-width:700px){.main-nav .nav-inner{grid-template-columns:1fr;gap:3px;padding:5px 12px;}.main-nav .logo-wrapper{justify-self:center;gap:10px;}.main-nav .logo-bdt{height:100px;max-width:130px;}.jfc-partner{padding-left:10px;}.jfc-logo{width:125px;}.main-nav .dealer-tag{font-size:9px;letter-spacing:.5px;}.main-nav .mobile-nav{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;padding-bottom:8px;}html{scroll-padding-top:200px;}}
+
+.nav-links{flex-wrap:wrap;gap:8px 14px}.heater-nav{color:#ffd08a!important}.hero-content h1{font-size:clamp(38px,7vw,92px);font-weight:900;text-transform:uppercase;font-style:italic;line-height:1}.hero-content h1 span{color:var(--brand-main)}.hero-content p{margin:18px auto 0;color:#e5e7eb;font-size:clamp(15px,2vw,18px);font-weight:700}.image-box img{width:100%;height:100%;object-fit:contain}.image-box [hidden]{display:none!important}.image-box .missing-photo{color:#cbd5e1;text-align:center}.product-card:hover .image-box img,.product-card:focus-within .image-box img,.product-card:active .image-box img{transform:none}@media(hover:hover) and (pointer:fine){.image-box:hover img{transform:scale(1.35)!important}}a:focus-visible,button:focus-visible{outline:3px solid #ffd08a;outline-offset:3px}.expert-box a{color:inherit;text-decoration:none}.product-badge{z-index:4}.mobile-nav a{min-height:44px;display:flex;align-items:center}@media(max-width:700px){.hero-actions a{width:100%}.image-box{height:220px}.main-nav .nav-inner{min-height:0}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.image-box:hover img{transform:none!important}}
+</style>
 </head>
 <body>
-    <canvas id="bg-canvas"></canvas>
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
 
-    <nav class="main-nav">
-        <div class="nav-inner site-shell">
-            <div class="nav-links">
-                <a href="index.html" class="">Paliwo</a>
-                <a href="adblue.html" class="active">AdBlue</a>
-                <a href="#kontakt">Kontakt</a>
-            </div>
-            <div class="logo-wrapper" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
-                <img src="logo%20BDT.png" alt="Best Diesel Tank" class="logo-bdt">
-                <span class="dealer-tag">Certyfikowany Dealer JFC</span>
-            </div>
-            <div class="expert-box">
-                <strong>Eksperci BDT</strong>
-                <span>Dostępni: Pon - Pt 8:00 - 21:00, Sob 10:00 - 18:00</span>
-            </div>
-        </div>
-        <div class="mobile-nav">
-            <a href="index.html" class="">Paliwo</a>
-            <a href="adblue.html" class="active">AdBlue</a>
-            <a href="#katalog">Katalog</a>
-            <a href="#kontakt">Kontakt</a>
-        </div>
-    </nav>
+    <nav class="main-nav" aria-label="Menu główne">
+<div class="nav-inner site-shell">
+<div class="nav-links">
+<a href="index.html">Paliwo</a>
+<a class="active" aria-current="page" href="adblue.html">AdBlue</a>
+<a href="rsm.html">RSM</a>
+<a class="heater-nav" href="nagrzewnice.html">Nagrzewnice</a>
+<a href="o-firmie.html">O firmie</a>
+<a href="kontakt.html">Kontakt</a>
+</div>
+<div class="logo-wrapper">
+<a class="bdt-home" href="index.html" aria-label="Best Diesel Tank – strona główna"><img alt="Best Diesel Tank" class="logo-bdt" src="logo%20BDT.png"/></a>
+<div class="jfc-partner"><span class="dealer-tag">Certyfikowany dealer JFC</span><img class="jfc-logo" src="img/logo-full-white.webp" alt="JFC Polska" width="2000" height="700"/></div>
+</div>
+<div class="expert-box">
+<strong><a href="kontakt.html">Eksperci BDT</a></strong>
+<span>Dostępni: Pon - Pt 8:00 - 21:00, Sob 10:00 - 18:00</span>
+</div>
+</div>
+<div class="mobile-nav">
+<a href="index.html">Paliwo</a>
+<a class="active" aria-current="page" href="adblue.html">AdBlue</a>
+<a href="rsm.html">RSM</a>
+<a class="heater-nav" href="nagrzewnice.html">Nagrzewnice</a>
+<a href="#katalog">Katalog</a>
+<a href="o-firmie.html">O firmie</a>
+<a href="kontakt.html">Kontakt</a>
+</div>
+</nav>
 
     <header class="hero">
-        <img src="img/targiBestDieselTank.jpeg" alt="Best Diesel Tank - certyfikowany dealer JFC">
+        <img src="targiBestDieselTank.webp" alt="Best Diesel Tank - certyfikowany dealer JFC">
     </header>
 
     <section class="hero-caption">
@@ -389,13 +411,13 @@
             <h2>Kontakt z ekspertem</h2>
             <p>Dobierzemy zbiornik AdBlue do floty, gospodarstwa lub bazy transportowej.</p>
             <div class="contact-actions">
-                <a href="tel:+48509999979" class="phone-link">
+                <a href="kontakt.html" class="phone-link">
                     <span>Zadzwoń do nas</span>
                     <strong>+48 509 999 979</strong>
                 </a>
-                <a href="mailto:bestdieseltank@o2.pl" class="mail-link">
+                <a href="kontakt.html#formularz" class="mail-link">
                     <span>Napisz wiadomość</span>
-                    <strong>bestdieseltank@o2.pl</strong>
+                    <strong>Formularz kontaktowy</strong>
                 </a>
             </div>
             <p style="margin-top:30px;padding-top:22px;border-top:1px solid rgba(255,255,255,.1);font-size:13px;color:#9ca3af;">
@@ -666,6 +688,7 @@
             const content = btn.parentElement.querySelector('.details-content');
             content.classList.toggle('open');
             btn.classList.toggle('active');
+            btn.setAttribute("aria-expanded", String(content.classList.contains("open")));
             btn.querySelector('span').innerText = content.classList.contains('open') ? 'Ukryj szczegóły' : 'Pokaż szczegóły techniczne';
         }
 
@@ -675,7 +698,7 @@
                     Zobacz konfiguracje wnętrza
                 </a>` : '';
             const configLink = SHOW_CONFIG_MAIL ? `
-                <a href="#kontakt" onclick="setProductInMessage('${safeText(p.name)}')" class="btn-inside">
+                <a href="kontakt.html?produkt=${encodeURIComponent(p.name)}#formularz" class="btn-inside">
                     Zapytaj o konfigurację
                 </a>` : '';
 
@@ -683,7 +706,7 @@
                 <article class="glass-panel product-card">
                     <div class="product-badge">${PRODUCT_BADGE}</div>
                     <div class="image-box">
-                        <img loading="lazy" src="${p.images[0]}" alt="${safeText(p.name)}" onerror="this.src='${PLACEHOLDER_IMAGE}'; this.alt='Zdjęcie produktu w przygotowaniu';">
+                        <img loading="lazy" src="${p.images[0]}" alt="${safeText(p.name)}" onerror="this.hidden=true;this.nextElementSibling.hidden=false;"><span class="missing-photo" hidden>Zdjęcie produktu w przygotowaniu</span>
                     </div>
                     <h4>${safeText(p.name)}</h4>
                     <div class="facts">
@@ -692,7 +715,7 @@
                     </div>
                     <div class="advantages-title">Główne atuty:</div>
                     <ul class="advantages">${p.advantages.map(a => `<li>${safeText(a)}</li>`).join('')}</ul>
-                    <button onclick="toggleDetails(this)" class="toggle-details-btn" type="button">
+                    <button onclick="toggleDetails(this)" class="toggle-details-btn" type="button" aria-expanded="false">
                         <span>Pokaż szczegóły techniczne</span>
                         <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
                     </button>
@@ -711,7 +734,7 @@
                     <div class="card-actions">
                         ${insideLink}
                         ${configLink}
-                        <button onclick="scrollToContact('${safeText(p.name)}')" class="btn-ask" type="button">Zapytaj o ten model</button>
+                        <a href="kontakt.html?produkt=${encodeURIComponent(p.name)}#formularz" class="btn-ask">Zapytaj o ten model</a>
                     </div>
                 </article>
             `;
@@ -736,25 +759,11 @@
             }).join('');
         }
 
-        function scrollToContact(productName = '') {
-            if (SHOW_CONFIG_MAIL && productName) setProductInMessage(productName);
-            document.getElementById('kontakt').scrollIntoView({ behavior: 'smooth' });
-        }
-
-        function setProductInMessage(productName) {
-            const subjectPrefix = PRODUCT_BADGE === 'AdBlue' ? 'Zapytanie o zbiornik AdBlue ' : 'Zapytanie o zbiornik paliwa ';
-            const subject = encodeURIComponent(subjectPrefix + productName);
-            const body = encodeURIComponent('Dzień dobry,\n\nProszę o ofertę i potwierdzenie konfiguracji dla modelu: ' + productName + '.\n\nPozdrawiam');
-            document.querySelectorAll('a[href^="mailto:"]').forEach(link => {
-                link.href = 'mailto:bestdieseltank@o2.pl?subject=' + subject + '&body=' + body;
-            });
-        }
-
-        window.onload = () => {
+        renderProducts();
+        if (ctx && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
             initParticles();
             animateParticles();
-            renderProducts();
-        };
+        }
         window.onresize = initParticles;
 
     </script>
